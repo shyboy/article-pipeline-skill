@@ -1,0 +1,47 @@
+# 账号配置模板
+# 复制本文件为 accounts.yaml，填入你自己的账号信息
+
+accounts:
+  - name: "账号名1"
+    platform: "公众号"              # 公众号 / 小红书 / 抖音 / B站
+    positioning: "面向谁，解决什么问题"
+    tone: "调性关键词1, 关键词2"     # 逗号分隔
+    positioning_doc: "/path/to/account1-positioning.md"   # 定位文档路径
+    daily_plan_doc: "/path/to/account1-daily-plan.md"     # 日更规划路径（可选）
+    color_preference: "暖色系"       # HTML排版配色偏好
+    banned_patterns:                 # 禁用句式列表
+      - "不是……，是……"
+
+  - name: "账号名2"
+    platform: "小红书"
+    positioning: "面向谁，解决什么问题"
+    tone: "关键词"
+    positioning_doc: "/path/to/account2-positioning.md"
+    daily_plan_doc: ""               # 没有日更规划可留空
+    color_preference: "冷色系"
+    banned_patterns: []
+
+# ---- 配置说明 ----
+#
+# name:             账号名，用于流程中识别
+# platform:         发布平台
+# positioning:      一句话定位，写清楚"面向谁+解决什么问题"
+# tone:             内容调性关键词，多个用逗号分隔
+# positioning_doc:  定位文档的绝对路径，流程步骤1会读取
+# daily_plan_doc:   日更规划文档路径，没有可留空
+# color_preference: HTML排版时的配色偏好，用于步骤10
+# banned_patterns:  写作时禁止使用的句式/词汇列表
+#
+# ---- 示例 ----
+#
+# accounts:
+#   - name: "效率工具站"
+#     platform: "公众号"
+#     positioning: "面向职场个人，帮每天干具体活的人用AI少加班"
+#     tone: "实操干货, 职场"
+#     positioning_doc: "/home/user/docs/效率工具站-定位.md"
+#     daily_plan_doc: "/home/user/docs/效率工具站-日更规划.md"
+#     color_preference: "科技蓝灰"
+#     banned_patterns:
+#       - "不是……，是……"
+#       - "扎心"
